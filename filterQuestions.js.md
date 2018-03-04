@@ -1,9 +1,9 @@
 # NullPointerException
-## Connect
+## Filter Questions
 _Last updated 04/03/18 - 17:13_
 
 
-### connect.php
+### filterQuestions.js
 **Includes:**
 
 NONE
