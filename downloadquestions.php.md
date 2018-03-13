@@ -29,4 +29,4 @@ NONE
 
 **Description:**
 
-downloadsquestions.php is the backend to qa.php. It downloads and filters the questions from the database to match the specified parameters (hot, top, new). The downloaded questions are got via filterQuestions.js, and are then used to populate the questions table on qa.php. filtering the questions on qa.php doesn't require a page reload.
+downloadquestions.php is the backend to qa.php. It downloads and filters the questions from the database to match the specified parameters (hot, top, new). The downloaded questions are got via filterQuestions.js, and are then used to populate the questions table on qa.php. filtering the questions on qa.php doesn't require a page reload.
